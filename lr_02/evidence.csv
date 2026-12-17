@@ -1,0 +1,14 @@
+evidence,present,example
+README,1,README.md
+LICENSE,1,LICENSE
+CHANGES,1,CHANGELOG.md
+CONTRIBUTING,1,CONTRIBUTING.md
+CODE_OF_CONDUCT,1,CODE_OF_CONDUCT.md
+SECURITY,1,SECURITY.md
+CI,1,.github/workflows/bundle-size.yml
+tests,1,tests/README.md
+docs,1,docs/.vitepress/config.mts
+pre-commit,0,
+issue templates,1,.github/ISSUE_TEMPLATE.md
+dependabot,1,.github/dependabot.yml
+packaging,1,package.json
