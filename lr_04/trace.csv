@@ -1,0 +1,16 @@
+requirement,test,expected,actual
+R1,T01,denied-unsigned,denied-unsigned
+R1,T02,invalid-time,invalid-time
+R1,T03,invalid-code,invalid-code
+R2,T04,invalid-kits,invalid-kits
+R2,T05,accepted,accepted
+R2,T06,accepted,accepted
+R2,T07,storage-full,storage-full
+R3,T08,duplicate-retry,duplicate-retry
+R3,T09,5,5
+R4,T10,code-conflict,code-conflict
+R4,T11,code-conflict,code-conflict
+R5,T12,2,2
+R5,T13,accepted,accepted
+R5,T14,storage-full,storage-full
+R6,T15,True,True
